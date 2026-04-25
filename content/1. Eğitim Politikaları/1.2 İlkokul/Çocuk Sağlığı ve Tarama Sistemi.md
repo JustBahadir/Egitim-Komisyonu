@@ -1,0 +1,2 @@
+- **Yıllık Tarama:** Tüm ilkokul öğrencileri, yılda bir kez olmak üzere okul bünyesinde veya ilgili sağlık merkezlerinde kapsamlı sağlık taramasından geçirilecektir.
+- **Kapsam:** Taramalar; fiziksel gelişim, görme, işitme ve genel sağlık durumunu kapsayacak, olası sorunlar erken teşhis edilerek müdahale edilecektir.

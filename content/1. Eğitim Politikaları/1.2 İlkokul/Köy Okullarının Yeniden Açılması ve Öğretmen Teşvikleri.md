@@ -1,0 +1,5 @@
+- **Okulların Açılması:** Kapatılan köy ilkokulları hemen yeniden açılacak ve gerekli öğretmen atamaları öncelikle bu bölgelere yapılacaktır.
+- **Barınma Desteği:** Köylerde görev yapan öğretmenlerin ev kiraları devlet tarafından karşılanacaktır.
+- **Lojman Teşviki:** Öğretmenlerine lojman/konut sağlayan köylere; ebe atanması, yol yapımı, su veya elektrik gibi alanlarda ek devlet hizmetleri öncelikli olarak sunulacaktır.
+- **Ekonomik Teşvikler:** - Köy okullarında görev yapan öğretmenlerin maaşlarında artış sağlanacaktır.
+    - Öğrencilerin ulusal/uluslararası sınavlarda veya kültür-sanat-spor alanlarında kazandıkları başarılar karşılığında ilgili köy öğretmenine **ödül ücretleri** verilecektir.

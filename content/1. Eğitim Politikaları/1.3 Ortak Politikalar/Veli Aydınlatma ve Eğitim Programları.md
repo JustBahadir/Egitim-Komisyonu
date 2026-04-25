@@ -1,0 +1,3 @@
+> [!info] Okul Öncesi Uygulaması Her okul öncesi kurum, öğrencilerin velilerine çocuklar hakkında temel bilgileri kazandırmak amacıyla **“veli eğitimi”** yapacaktır.
+
+> [!info] İlkokul Uygulaması İlkokul çağındaki çocukların anne-babalarına yönelik olarak; çocukların **fiziki, bilişsel ve psikolojik özelliklerine** ilişkin aydınlatma toplantıları yapılacak ve okulların bilgilendirici materyal hazırlaması zorunlu olacaktır.

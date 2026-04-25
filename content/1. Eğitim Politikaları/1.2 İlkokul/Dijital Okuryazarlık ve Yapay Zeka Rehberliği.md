@@ -1,0 +1,4 @@
+- **Dijital Üretkenlik:** Çocukların dijital çağın sadece tüketicisi değil, üreticisi olmaya hazırlanması hedeflenmektedir.
+- **Denetimli Kullanım:** İlkokul çocuklarının, denetlenmek koşuluyla günün belli aralıklarında dijital teknolojileri kullanmalarına izin verilecektir.
+- **Gelecek Teknolojileri:** Öğrencilerin yapay zeka ve kodlama gibi araçları erken yaşta ve doğru şekilde kullanmalarına profesyonel rehberlik edilecektir.
+- **Altyapı:** Tüm ilkokulların internet altyapısı bu modern ihtiyaçlara göre modernize edilecektir.
